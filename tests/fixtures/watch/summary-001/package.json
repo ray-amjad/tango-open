@@ -1,0 +1,33 @@
+{
+  "kind": "summary",
+  "youtube_id": "fixture-001",
+  "title": "中古車はいつ売るのがいい？",
+  "channel": "Tango summary",
+  "source_lang": "en",
+  "source_title": "When is the best time to sell your used car?",
+  "source_channel": "Tango fixture (EN)",
+  "narrator": "fixture:silent",
+  "duration_s": 30,
+  "domain": "車・お金",
+  "stats": { "coverage": 96, "speed": "slow", "speakers": 1, "difficulty": "easy" },
+  "help_track": { "segments": [] },
+  "transcript": {
+    "cues": [
+      { "i": 0, "start": 0.5, "end": 4.5, "text": "今日は、中古車をいつ売るといいか、という話です。", "speaker": null },
+      { "i": 1, "start": 5, "end": 9.5, "text": "答えは、三月です。お店がたくさん車を買いたいからです。", "speaker": null },
+      { "i": 2, "start": 10, "end": 14.5, "text": "三月は決算の時期なので、値段が少し高くなります。", "speaker": null },
+      { "i": 3, "start": 15, "end": 19.5, "text": "でも、走行距離が長い車は、安くなることもあります。", "speaker": null },
+      { "i": 4, "start": 20, "end": 24.5, "text": "だから、いくつかのお店で値段を比べるのが大事です。", "speaker": null },
+      { "i": 5, "start": 25, "end": 29.5, "text": "まとめ：三月に、比べてから売りましょう。", "speaker": null }
+    ]
+  },
+  "quiz": [
+    { "start": 5, "end": 14.5, "question": "どうして三月に売るといいのですか？", "reference": "決算の時期で、お店がたくさん車を買いたいので、値段が高くなるからです。", "key_points": ["決算の時期", "値段が高くなる"] },
+    { "start": 20, "end": 29.5, "question": "売る前に何をするといいですか？", "reference": "いくつかのお店で値段を比べることです。", "key_points": ["値段を比べる"] }
+  ],
+  "cards": [
+    { "cue": 0, "word_form": "中古車", "reading": "ちゅうこしゃ", "sentence": "今日は、<b>中古車</b>をいつ売るといいか、という話です。", "english": "A used car.", "tags": ["source::watch"] },
+    { "cue": 2, "word_form": "値段", "reading": "ねだん", "sentence": "三月は決算の時期なので、<b>値段</b>が少し高くなります。", "english": "Price.", "tags": ["source::watch"] },
+    { "cue": 4, "word_form": "比べる", "reading": "くらべる", "sentence": "いくつかのお店で値段を<b>比べる</b>のが大事です。", "english": "To compare.", "tags": ["source::watch"] }
+  ]
+}

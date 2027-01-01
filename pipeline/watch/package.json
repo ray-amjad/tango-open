@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "name": "tango-watch-pipeline",
+  "version": "1.0.0",
+  "description": "見る: turns YouTube videos into Tango video packages (RUNBOOK.md)",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "kuromoji": "^0.1.2",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "youtube_id": "fixture-001",
+  "title": "引っ越しの前に車を売る話",
+  "channel": "Tango fixture",
+  "duration_s": 40,
+  "domain": "車・お金",
+  "stats": { "coverage": 94, "speed": "natural", "speakers": 2, "difficulty": "medium" },
+  "help_track": {
+    "segments": [
+      {
+        "id": "primer",
+        "kind": "primer",
+        "at": 0,
+        "level": 1,
+        "title": "この動画のあらすじ",
+        "body_html": "引っ越しの前に、<b>車</b>を売るかどうか二人が話します。<br><ruby>走行距離<rt>そうこうきょり</rt></ruby>と<span class=\"nw\">相場</span>がポイントです。",
+        "keywords": ["走行距離", "相場", "決算"],
+        "image_key": null,
+        "narration_file": "narration-1.mp3",
+        "duration_s": 6
+      },
+      {
+        "id": "next-1",
+        "kind": "next",
+        "at": 12,
+        "level": 2,
+        "title": "次はこうなる",
+        "body_html": "店員が<b>決算</b>の時期だから高く買えると言います。",
+        "keywords": ["決算"],
+        "image_file": "frame-9.jpg",
+        "narration_file": "narration-2.mp3",
+        "duration_s": 5
+      },
+      {
+        "id": "catch-1",
+        "kind": "catch",
+        "at": 20,
+        "level": 3,
+        "title": "今のところ",
+        "body_html": "車は十万キロ走っていて、<b>相場</b>より少し安い値段でした。",
+        "keywords": ["相場"],
+        "image_key": null,
+        "narration_key": null,
+        "duration_s": 4
+      },
+      {
+        "id": "replay-1",
+        "kind": "replay",
+        "at": 28,
+        "level": 2,
+        "title": "もう一度ゆっくり",
+        "body_html": "",
+        "keywords": [],
+        "image_key": null,
+        "narration_key": null,
+        "duration_s": 4,
+        "replay": { "start": 15, "end": 18, "rate": 0.75 }
+      },
+      {
+        "id": "recap",
+        "kind": "recap",
+        "at": 40,
+        "level": 1,
+        "title": "まとめ",
+        "body_html": "<b>決算</b>の時期に売ると高くなることがあります。",
+        "keywords": ["決算", "引っ越し"],
+        "image_key": null,
+        "narration_key": null,
+        "duration_s": 5
+      }
+    ]
+  },
+  "transcript": {
+    "cues": [
+      { "i": 0, "start": 0.5, "end": 3.5, "text": "来月引っ越しするんだけど、車どうしようかな。", "speaker": "A" },
+      { "i": 1, "start": 4, "end": 7.5, "text": "売っちゃえば？向こうでは使わないでしょ。", "speaker": "B" },
+      { "i": 2, "start": 8, "end": 11.5, "text": "今は決算の時期だから、高く買ってくれるらしいよ。", "speaker": "B" },
+      { "i": 3, "start": 12, "end": 15, "text": "へえ、そうなんだ。", "speaker": "A" },
+      { "i": 4, "start": 15, "end": 18.5, "text": "でも走行距離がもう十万キロ超えてるんだよね。", "speaker": "A" },
+      { "i": 5, "start": 19, "end": 22.5, "text": "それなら相場より少し安くなるかも。", "speaker": "B" },
+      { "i": 6, "start": 23, "end": 26.5, "text": "とりあえず査定だけしてもらおうかな。", "speaker": "A" },
+      { "i": 7, "start": 27, "end": 30.5, "text": "引っ越しの荷物も減るし、ちょうどいいね。", "speaker": "B" },
+      { "i": 8, "start": 31, "end": 34.5, "text": "机と椅子も売れるかな。", "speaker": "A" },
+      { "i": 9, "start": 35, "end": 39.5, "text": "それはリサイクルショップかな。", "speaker": "B" }
+    ]
+  },
+  "quiz": [
+    {
+      "start": 8,
+      "end": 15,
+      "question": "どうして今、車を売るといいのですか？",
+      "reference": "決算の時期なので、お店が高く買ってくれるからです。",
+      "key_points": ["決算の時期", "高く買ってくれる"],
+      "question_en": "Why is now a good time to sell the car?",
+      "reference_en": "It's the end of the financial period, so the shop will pay a high price.",
+      "key_points_en": ["The end of the financial period", "They'll pay a high price"]
+    },
+    {
+      "start": 15,
+      "end": 22.5,
+      "question": "車の値段について何が心配ですか？",
+      "reference": "走行距離が十万キロを超えているので、相場より安くなるかもしれないことです。",
+      "key_points": ["走行距離が十万キロ以上", "相場より安い"],
+      "question_en": "What is the worry about the car's price?",
+      "reference_en": "It has done over 100,000 km, so it may sell for less than the market price.",
+      "key_points_en": ["Over 100,000 km", "Below the market price"]
+    },
+    {
+      "start": 27,
+      "end": 39.5,
+      "question": "車のほかに何を売りたいですか？",
+      "reference": "机と椅子です。リサイクルショップで売るといいと言われました。",
+      "key_points": ["机と椅子", "リサイクルショップ"]
+    }
+  ],
+  "cards": [
+    {
+      "cue": 2,
+      "word_form": "決算",
+      "reading": "けっさん",
+      "sentence": "今は<b>決算</b>の時期だから、高く買ってくれるらしいよ。",
+      "explanation": "会社が一年（や半年）のお金の計算をまとめること。",
+      "english": "Settling the accounts; the end of a financial period.",
+      "tags": ["source::watch"],
+      "audio_file": "clip-9.mp3",
+      "picture_file": "frame-9.jpg"
+    },
+    {
+      "cue": 4,
+      "word_form": "走行距離",
+      "reading": "そうこうきょり",
+      "sentence": "でも<b>走行距離</b>がもう十万キロ超えてるんだよね。",
+      "explanation": "車がこれまでに走った長さの合計。",
+      "english": "Mileage (distance driven).",
+      "tags": ["source::watch"],
+      "audio_file": "clip-15.mp3",
+      "picture_file": "frame-15.jpg"
+    },
+    {
+      "cue": 5,
+      "word_form": "相場",
+      "reading": "そうば",
+      "sentence": "それなら<b>相場</b>より少し安くなるかも。",
+      "explanation": "そのときの、ふつうの値段。",
+      "english": "The going rate; the market price.",
+      "tags": ["source::watch"]
+    },
+    {
+      "cue": 7,
+      "word_form": "引っ越し",
+      "reading": "ひっこし",
+      "sentence": "<b>引っ越し</b>の荷物も減るし、ちょうどいいね。",
+      "explanation": "住む家を変えること。",
+      "english": "Moving house.",
+      "tags": ["source::watch"],
+      "audio_file": "clip-31.mp3",
+      "picture_file": "frame-31.jpg"
+    },
+    {
+      "cue": 8,
+      "word_form": "机",
+      "reading": "つくえ",
+      "sentence": "<b>机</b>と椅子も売れるかな。",
+      "explanation": "勉強や仕事をするときに使う台。",
+      "english": "Desk.",
+      "tags": ["source::watch"],
+      "already_known": true
+    }
+  ]
+}

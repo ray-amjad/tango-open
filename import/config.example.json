@@ -1,0 +1,20 @@
+{
+  "note_type": "My Sentence Mining",
+  "timezone": "Asia/Tokyo",
+  "fields": {
+    "word_form": "Expression",
+    "reading": "Reading",
+    "sentence": "Sentence",
+    "sentence_audio": "SentenceAudio",
+    "picture": "Picture",
+    "explanation": "Meaning",
+    "explanation_audio": null,
+    "definition": null,
+    "pitch_accent": null,
+    "frequency_yomitan": null,
+    "frequency_addon": null,
+    "source_url": null,
+    "previous_versions": null,
+    "ai_instructions": null
+  }
+}

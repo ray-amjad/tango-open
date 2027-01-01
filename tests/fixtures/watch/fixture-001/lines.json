@@ -1,0 +1,388 @@
+{
+ "note": "put_video_lines input for the fixture video: tokens from pipeline/watch/lines.mjs --cues (kuromoji), new flags set by hand, English written by hand. scripts/seed-watch.mjs writes them after publishing.",
+ "lines": [
+  {
+   "index": 0,
+   "en": "I am moving next month. What should I do about the car?",
+   "tokens": [
+    {
+     "surface": "来月",
+     "reading": "らいげつ"
+    },
+    {
+     "surface": "引っ越し",
+     "reading": "ひっこし"
+    },
+    {
+     "surface": "する"
+    },
+    {
+     "surface": "ん"
+    },
+    {
+     "surface": "だ"
+    },
+    {
+     "surface": "けど"
+    },
+    {
+     "surface": "、"
+    },
+    {
+     "surface": "車",
+     "reading": "くるま"
+    },
+    {
+     "surface": "どう"
+    },
+    {
+     "surface": "しよう",
+     "base": "する"
+    },
+    {
+     "surface": "か"
+    },
+    {
+     "surface": "な"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "en": "Why not just sell it? You will not use it over there, right?",
+   "tokens": [
+    {
+     "surface": "売っちゃえば",
+     "reading": "うっちゃえば",
+     "base": "売る"
+    },
+    {
+     "surface": "？"
+    },
+    {
+     "surface": "向こう",
+     "reading": "むこう"
+    },
+    {
+     "surface": "で"
+    },
+    {
+     "surface": "は"
+    },
+    {
+     "surface": "使わないでしょ",
+     "reading": "つかわないでしょ",
+     "base": "使う"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "en": "It is the end of the financial year now, so apparently they will pay a lot for it.",
+   "tokens": [
+    {
+     "surface": "今",
+     "reading": "いま"
+    },
+    {
+     "surface": "は"
+    },
+    {
+     "surface": "決算",
+     "reading": "けっさん",
+     "new": true
+    },
+    {
+     "surface": "の"
+    },
+    {
+     "surface": "時期",
+     "reading": "じき"
+    },
+    {
+     "surface": "だ"
+    },
+    {
+     "surface": "から"
+    },
+    {
+     "surface": "、"
+    },
+    {
+     "surface": "高く",
+     "reading": "たかく",
+     "base": "高い"
+    },
+    {
+     "surface": "買ってくれるらしい",
+     "reading": "かってくれるらしい",
+     "base": "買う"
+    },
+    {
+     "surface": "よ"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "en": "Oh, really?",
+   "tokens": [
+    {
+     "surface": "へえ"
+    },
+    {
+     "surface": "、"
+    },
+    {
+     "surface": "そう"
+    },
+    {
+     "surface": "な",
+     "base": "だ"
+    },
+    {
+     "surface": "ん"
+    },
+    {
+     "surface": "だ"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "en": "But it has already done over 100,000 kilometres.",
+   "tokens": [
+    {
+     "surface": "でも"
+    },
+    {
+     "surface": "走行",
+     "reading": "そうこう",
+     "new": true
+    },
+    {
+     "surface": "距離",
+     "reading": "きょり",
+     "new": true
+    },
+    {
+     "surface": "が"
+    },
+    {
+     "surface": "もう"
+    },
+    {
+     "surface": "十",
+     "reading": "じゅう"
+    },
+    {
+     "surface": "万",
+     "reading": "まん"
+    },
+    {
+     "surface": "キロ"
+    },
+    {
+     "surface": "超えてる",
+     "reading": "こえてる",
+     "base": "超える"
+    },
+    {
+     "surface": "ん"
+    },
+    {
+     "surface": "だ"
+    },
+    {
+     "surface": "よ"
+    },
+    {
+     "surface": "ね"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "en": "Then it might go for a bit under the market price.",
+   "tokens": [
+    {
+     "surface": "それなら"
+    },
+    {
+     "surface": "相場",
+     "reading": "そうば",
+     "new": true
+    },
+    {
+     "surface": "より"
+    },
+    {
+     "surface": "少し",
+     "reading": "すこし"
+    },
+    {
+     "surface": "安く",
+     "reading": "やすく",
+     "base": "安い"
+    },
+    {
+     "surface": "なる"
+    },
+    {
+     "surface": "かも"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "en": "For now, maybe I will just get it appraised.",
+   "tokens": [
+    {
+     "surface": "とりあえず"
+    },
+    {
+     "surface": "査定",
+     "reading": "さてい",
+     "new": true
+    },
+    {
+     "surface": "だけ"
+    },
+    {
+     "surface": "してもらおう",
+     "base": "する"
+    },
+    {
+     "surface": "か"
+    },
+    {
+     "surface": "な"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "en": "It means less to carry when you move, too. Perfect timing.",
+   "tokens": [
+    {
+     "surface": "引っ越し",
+     "reading": "ひっこし"
+    },
+    {
+     "surface": "の"
+    },
+    {
+     "surface": "荷物",
+     "reading": "にもつ",
+     "new": true
+    },
+    {
+     "surface": "も"
+    },
+    {
+     "surface": "減る",
+     "reading": "へる"
+    },
+    {
+     "surface": "し"
+    },
+    {
+     "surface": "、"
+    },
+    {
+     "surface": "ちょうど"
+    },
+    {
+     "surface": "いい"
+    },
+    {
+     "surface": "ね"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "en": "I wonder if the desk and the chair will sell too.",
+   "tokens": [
+    {
+     "surface": "机",
+     "reading": "つくえ"
+    },
+    {
+     "surface": "と"
+    },
+    {
+     "surface": "椅子",
+     "reading": "いす"
+    },
+    {
+     "surface": "も"
+    },
+    {
+     "surface": "売れる",
+     "reading": "うれる"
+    },
+    {
+     "surface": "か"
+    },
+    {
+     "surface": "な"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "en": "That would be a recycle shop.",
+   "tokens": [
+    {
+     "surface": "それ"
+    },
+    {
+     "surface": "は"
+    },
+    {
+     "surface": "リサイクル"
+    },
+    {
+     "surface": "ショップ"
+    },
+    {
+     "surface": "か"
+    },
+    {
+     "surface": "な"
+    },
+    {
+     "surface": "。"
+    }
+   ]
+  }
+ ]
+}

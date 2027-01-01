@@ -1,0 +1,1 @@
+ALTER TABLE `notes` ADD `english` text DEFAULT '' NOT NULL;

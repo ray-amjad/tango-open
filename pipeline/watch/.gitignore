@@ -1,0 +1,20 @@
+# The learner's data and run state, and material taken from real videos: never commit (RUNBOOK.md, "Setup").
+node_modules/
+work/
+packages/
+done.txt
+channels.json
+corpus-videos.json
+domain-corpus.json
+content/*
+!content/example.json
+keyterms/
+lib/snap.json
+lib/known.json
+lib/known-words.json
+lib/sudachi/
+lib/targets.json
+*.mp4
+*.mp3
+*.webp
+*.jpg

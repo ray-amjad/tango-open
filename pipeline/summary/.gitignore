@@ -1,0 +1,4 @@
+# Run state, and material taken from real videos: never commit.
+work/
+packages/
+content/

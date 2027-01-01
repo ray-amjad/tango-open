@@ -1,0 +1,219 @@
+{
+ "about": "An INVENTED example of content/<youtube_id>.json: no such video, shop or people. example_transcript is what work/<id>/transcript.txt would hold; the build ignores it and this note.",
+ "domain": "家電量販店・買い物",
+ "difficulty": "medium",
+ "fixes": [
+  ["祖父の肩身", "祖父の形見"]
+ ],
+ "speaker_fixes": [
+  ["というわけで", "A"]
+ ],
+ "segments": [
+  {
+   "kind": "primer",
+   "level": 1,
+   "title": "この動画は",
+   "narration": "古い傘を直してもらう話だよ。お店の人の話し方に注意して聞こう。",
+   "body_html": "古い傘を<span class=\"nw\">修理</span>に出す。<br>いくらかかる？",
+   "keywords": ["修理"],
+   "image_at": 3
+  },
+  {
+   "kind": "next",
+   "at": 14,
+   "level": 2,
+   "title": "次はこうなる",
+   "narration": "次は、傘のどこが悪いか見るよ。骨と布の話だ。",
+   "body_html": "悪い所は二つ<br>① <b>骨</b>　② <b>布</b>",
+   "keywords": ["骨", "布"]
+  },
+  {
+   "kind": "catch",
+   "at": 36,
+   "level": 1,
+   "title": "気づいた？",
+   "narration": "「もったいない」は、まだ使えるのに捨てたくない気持ちだよ。",
+   "body_html": "<b>もったいない</b> = まだ使えるのに",
+   "keywords": ["もったいない"]
+  },
+  {
+   "kind": "replay",
+   "at": 58,
+   "level": 2,
+   "title": "もう一回",
+   "narration": "お金の話をもう一回、ゆっくり聞こう。",
+   "body_html": "骨 八百円 ＋ <span class=\"nw\">継ぎ当て</span> 五百円",
+   "keywords": ["見積もり"],
+   "replay": {
+    "start": 41.5,
+    "end": 58,
+    "rate": 0.85
+   }
+  },
+  {
+   "kind": "next",
+   "at": 74,
+   "level": 2,
+   "title": "次はこうなる",
+   "narration": "次は、直るまで待つ話。雨が降りそうだよ。",
+   "body_html": "三十分 待つ → 外は雨？",
+   "keywords": ["在庫"]
+  },
+  {
+   "kind": "catch",
+   "at": 91,
+   "level": 2,
+   "title": "気づいた？",
+   "narration": "「持っていきな」は「持っていきなさい」の短い形。強いけど、親切な言い方だよ。",
+   "body_html": "持っていき<b>な</b> = 持っていきなさい",
+   "keywords": ["〜な"]
+  },
+  {
+   "kind": "recap",
+   "level": 1,
+   "title": "まとめ",
+   "narration": "傘は安く、早く直ったね。大事に使えば、まだ長く使えるよ。",
+   "body_html": "八百円＋五百円、三十分で<br>古い傘が直った",
+   "keywords": ["愛着"]
+  }
+ ],
+ "cards": [
+  {
+   "word_form": "年季",
+   "reading": "ねんき",
+   "near": 9.5,
+   "raw": "これはまた、ずいぶん年季が入った傘だね。",
+   "sentence": "これはまた、ずいぶん<b>年季</b>が入った傘だね。",
+   "explanation": "「年季が入る」は、長い間使って、古くなっていることだよ。いい意味でもよく使うんだ。",
+   "english": "<p><b>年季</b> means long years of use; 年季が入る is to be well worn from them.</p><p>「これはまた、ずいぶん年季が入った傘だね。」</p><p>“Now this is an umbrella that has seen a good many years.”</p>"
+  },
+  {
+   "word_form": "形見",
+   "reading": "かたみ",
+   "near": 14.5,
+   "raw": "祖父の肩身なんです。",
+   "sentence": "祖父の<b>形見</b>なんです。",
+   "explanation": "「形見」は、亡くなった人が残した、大切な物のことだよ。",
+   "english": "<p><b>形見</b> means a keepsake left by someone who has died.</p><p>「祖父の形見なんです。」</p><p>“It was left to me by my grandfather.”</p>"
+  },
+  {
+   "word_form": "傷む",
+   "reading": "いたむ",
+   "near": 19.5,
+   "raw": "骨は取り替えれば済むけど、布も少し傷んでるね。",
+   "sentence": "骨は取り替えれば済むけど、布も少し<b>傷んでる</b>ね。",
+   "explanation": "「傷む」は、物が古くなって、悪くなることだよ。食べ物にも使うんだ。",
+   "english": "<p><b>傷む</b> means to wear out or get damaged (of things), to go bad (of food).</p><p>「骨は取り替えれば済むけど、布も少し傷んでるね。」</p><p>“Swapping the rib will fix that, but the cloth is a little worn too.”</p>"
+  },
+  {
+   "word_form": "張り替える",
+   "reading": "はりかえる",
+   "near": 25.5,
+   "raw": "布も張り替えたほうがいいですか。",
+   "sentence": "布も<b>張り替えた</b>ほうがいいですか。",
+   "explanation": "「張り替える」は、古い布や紙を取って、新しいのを付けることだよ。",
+   "english": "<p><b>張り替える</b> means to re-cover, to replace the cloth or paper on something.</p><p>「布も張り替えたほうがいいですか。」</p><p>“Should I have the cloth replaced as well?”</p>"
+  },
+  {
+   "word_form": "継ぎ当て",
+   "reading": "つぎあて",
+   "near": 30.5,
+   "raw": "いや、継ぎ当てで十分だよ。",
+   "sentence": "いや、<b>継ぎ当て</b>で十分だよ。",
+   "explanation": "「継ぎ当て」は、穴が開いた所に、別の布を付けて直すことだよ。",
+   "english": "<p><b>継ぎ当て</b> means a patch, or patching a hole.</p><p>「いや、継ぎ当てで十分だよ。」</p><p>“No, a patch will do just fine.”</p>"
+  },
+  {
+   "word_form": "見積もり",
+   "reading": "みつもり",
+   "near": 41.5,
+   "raw": "じゃあ、見積もりを出すね。",
+   "sentence": "じゃあ、<b>見積もり</b>を出すね。",
+   "explanation": "「見積もり」は、いくらかかるか、先に計算して教えることだよ。",
+   "english": "<p><b>見積もり</b> means an estimate of the cost.</p><p>「じゃあ、見積もりを出すね。」</p><p>“Right, I will give you an estimate.”</p>"
+  },
+  {
+   "word_form": "儲け",
+   "reading": "もうけ",
+   "near": 52.5,
+   "raw": "うちは儲けより、長く使ってもらうのが一番なんでね。",
+   "sentence": "うちは<b>儲け</b>より、長く使ってもらうのが一番なんでね。",
+   "explanation": "「儲け」は、仕事をして手に入るお金のことだよ。",
+   "english": "<p><b>儲け</b> means profit.</p><p>「うちは儲けより、長く使ってもらうのが一番なんでね。」</p><p>“For us, having things used for a long time matters more than profit, you see.”</p>"
+  },
+  {
+   "word_form": "愛着",
+   "reading": "あいちゃく",
+   "near": 63.5,
+   "raw": "でも、直した傘には愛着がわくんだよ。",
+   "sentence": "でも、直した傘には<b>愛着</b>がわくんだよ。",
+   "explanation": "「愛着」は、長く使った物を、とても好きで大切に思う気持ちだよ。",
+   "english": "<p><b>愛着</b> means affection for something you have had a long time.</p><p>「でも、直した傘には愛着がわくんだよ。」</p><p>“But you grow fond of an umbrella that has been mended.”</p>"
+  },
+  {
+   "word_form": "在庫",
+   "reading": "ざいこ",
+   "near": 74.5,
+   "raw": "部品は在庫があるから、三十分もあれば仕上がるよ。",
+   "sentence": "部品は<b>在庫</b>があるから、三十分もあれば仕上がるよ。",
+   "explanation": "「在庫」は、お店に今ある品物のことだよ。なくなると「在庫切れ」だね。",
+   "english": "<p><b>在庫</b> means stock, what a shop has on hand.</p><p>「部品は在庫があるから、三十分もあれば仕上がるよ。」</p><p>“I have the parts in stock, so thirty minutes will be enough to finish it.”</p>"
+  },
+  {
+   "word_form": "見分け",
+   "reading": "みわけ",
+   "near": 108.5,
+   "raw": "どこが折れていたのか、見分けがつきません。",
+   "sentence": "どこが折れていたのか、<b>見分け</b>がつきません。",
+   "explanation": "「見分けがつかない」は、見ても違いが分からないことだよ。",
+   "english": "<p><b>見分け</b> means telling things apart; 見分けがつかない is to be unable to.</p><p>「どこが折れていたのか、見分けがつきません。」</p><p>“I cannot tell where it was broken.”</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "start": 14.5,
+   "end": 36,
+   "question": "What is wrong with the umbrella, and what does the repairer advise?",
+   "reference": "One rib is broken and the cloth is a little worn. He will replace the rib, but says a patch is enough for the cloth, because it would be a waste to lose the pattern.",
+   "key_points": ["One rib (骨) is broken", "The cloth is a little worn", "A patch is enough; no new cloth, to keep the pattern"]
+  },
+  {
+   "start": 41.5,
+   "end": 69,
+   "question": "Why is the repair so cheap, and what does he say about mended umbrellas?",
+   "reference": "He cares more about things being used for a long time than about profit. He says people grow fond of an umbrella that has been mended.",
+   "key_points": ["800 yen for the rib and 500 for the patch", "Long use matters more to him than profit", "You grow fond (愛着) of a mended umbrella"]
+  },
+  {
+   "start": 74.5,
+   "end": 102,
+   "question": "How long does the repair take, and what does he do for the customer meanwhile?",
+   "reference": "Thirty minutes, because the parts are in stock. It looks like rain, so he lends the customer an umbrella while they walk around nearby.",
+   "key_points": ["Thirty minutes, as the parts are in stock", "It looks like rain", "He lends them an umbrella"]
+  }
+ ],
+ "example_transcript": [
+  { "start": 0.5, "end": 4.5, "speaker": "A", "text": "今日は、町はずれの傘の修理屋さんに来ています。" },
+  { "start": 5, "end": 9, "speaker": "A", "text": "こちらの店では、古い傘を新品みたいに直してくれるそうです。" },
+  { "start": 9.5, "end": 14, "speaker": "B", "text": "いらっしゃい。これはまた、ずいぶん年季が入った傘だね。" },
+  { "start": 14.5, "end": 19, "speaker": "A", "text": "祖父の肩身なんです。骨が一本折れてしまって。" },
+  { "start": 19.5, "end": 25, "speaker": "B", "text": "ああ、ここか。骨は取り替えれば済むけど、布も少し傷んでるね。" },
+  { "start": 25.5, "end": 30, "speaker": "A", "text": "布も張り替えたほうがいいですか。" },
+  { "start": 30.5, "end": 36, "speaker": "B", "text": "いや、継ぎ当てで十分だよ。せっかくの柄がもったいない。" },
+  { "start": 36.5, "end": 41, "speaker": "A", "text": "よかった。この柄、気に入ってるんです。" },
+  { "start": 41.5, "end": 47, "speaker": "B", "text": "じゃあ、見積もりを出すね。骨が八百円、継ぎ当てが五百円。" },
+  { "start": 47.5, "end": 52, "speaker": "A", "text": "えっ、そんなに安いんですか。" },
+  { "start": 52.5, "end": 58, "speaker": "B", "text": "うちは儲けより、長く使ってもらうのが一番なんでね。" },
+  { "start": 58.5, "end": 63, "speaker": "A", "text": "買い替えたほうが早いって、よく言われませんか。" },
+  { "start": 63.5, "end": 69, "speaker": "B", "text": "言われる、言われる。でも、直した傘には愛着がわくんだよ。" },
+  { "start": 69.5, "end": 74, "speaker": "A", "text": "どのくらいかかりますか。" },
+  { "start": 74.5, "end": 80, "speaker": "B", "text": "部品は在庫があるから、三十分もあれば仕上がるよ。" },
+  { "start": 80.5, "end": 85, "speaker": "A", "text": "じゃあ、近くをぶらぶらして待ってます。" },
+  { "start": 85.5, "end": 91, "speaker": "B", "text": "雨が降りそうだから、これ持っていきな。貸し出し用の傘だ。" },
+  { "start": 91.5, "end": 96, "speaker": "A", "text": "わあ、助かります。ありがとうございます。" },
+  { "start": 96.5, "end": 102, "speaker": "A", "text": "というわけで、三十分後に戻ってきました。" },
+  { "start": 102.5, "end": 108, "speaker": "B", "text": "はい、お待たせ。開いてみて。新品同様でしょ。" },
+  { "start": 108.5, "end": 114, "speaker": "A", "text": "本当だ。どこが折れていたのか、見分けがつきません。" },
+  { "start": 114.5, "end": 119, "speaker": "B", "text": "大事に使えば、あと二十年はもつよ。" }
+ ]
+}

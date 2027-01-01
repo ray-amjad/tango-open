@@ -1,0 +1,8 @@
+# Per-user files: never commit these.
+.env
+!.env.example
+config.json
+.venv/
+work/
+__pycache__/
+*.pyc

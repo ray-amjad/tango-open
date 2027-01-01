@@ -1,0 +1,324 @@
+{
+  "book": {
+    "slug": "fixture-listen-001",
+    "title": "テスト朗読 朝のコンビニ",
+    "author": "Tango fixture",
+    "shelf": "listening"
+  },
+  "tracks": [
+    {
+      "filename": "chapter-01.mp3",
+      "title": "第1章",
+      "duration_ms": 20872,
+      "sentences": [
+        {
+          "text": "コンビニの前の道に、朝の光が静かに流れ込んでいる。",
+          "start_ms": 660,
+          "end_ms": 5883,
+          "words": [
+            {
+              "text": "コンビニ",
+              "start_ms": 660,
+              "end_ms": 1221
+            },
+            {
+              "text": "の",
+              "start_ms": 1281,
+              "end_ms": 1361
+            },
+            {
+              "text": "前",
+              "start_ms": 1441,
+              "end_ms": 1641
+            },
+            {
+              "text": "の",
+              "start_ms": 1701,
+              "end_ms": 1801
+            },
+            {
+              "text": "道",
+              "start_ms": 1861,
+              "end_ms": 1981
+            },
+            {
+              "text": "に",
+              "start_ms": 2201,
+              "end_ms": 2281
+            },
+            {
+              "text": "、",
+              "start_ms": 2281,
+              "end_ms": 2281
+            },
+            {
+              "text": "朝",
+              "start_ms": 3122,
+              "end_ms": 3302
+            },
+            {
+              "text": "の",
+              "start_ms": 3322,
+              "end_ms": 3402
+            },
+            {
+              "text": "光",
+              "start_ms": 3462,
+              "end_ms": 3582
+            },
+            {
+              "text": "が",
+              "start_ms": 3862,
+              "end_ms": 3942
+            },
+            {
+              "text": "静か",
+              "start_ms": 4262,
+              "end_ms": 4703
+            },
+            {
+              "text": "に",
+              "start_ms": 4763,
+              "end_ms": 4843
+            },
+            {
+              "text": "流れ込んで",
+              "start_ms": 4923,
+              "end_ms": 5643
+            },
+            {
+              "text": "いる",
+              "start_ms": 5723,
+              "end_ms": 5883
+            },
+            {
+              "text": "。",
+              "start_ms": 5883,
+              "end_ms": 5883
+            }
+          ]
+        },
+        {
+          "text": "店長は、落ち着いて振る舞うことを、古い時計の部品を直せる唯一のコツだと言った。",
+          "start_ms": 7484,
+          "end_ms": 15609,
+          "words": [
+            {
+              "text": "店長",
+              "start_ms": 7484,
+              "end_ms": 7904
+            },
+            {
+              "text": "は",
+              "start_ms": 7945,
+              "end_ms": 8025
+            },
+            {
+              "text": "、",
+              "start_ms": 8025,
+              "end_ms": 8025
+            },
+            {
+              "text": "落ち着いて",
+              "start_ms": 8865,
+              "end_ms": 9585
+            },
+            {
+              "text": "振る舞う",
+              "start_ms": 9685,
+              "end_ms": 10126
+            },
+            {
+              "text": "こと",
+              "start_ms": 10186,
+              "end_ms": 10446
+            },
+            {
+              "text": "を",
+              "start_ms": 10566,
+              "end_ms": 10586
+            },
+            {
+              "text": "、",
+              "start_ms": 10586,
+              "end_ms": 10586
+            },
+            {
+              "text": "古い",
+              "start_ms": 11386,
+              "end_ms": 11827
+            },
+            {
+              "text": "時計",
+              "start_ms": 11927,
+              "end_ms": 12227
+            },
+            {
+              "text": "の",
+              "start_ms": 12367,
+              "end_ms": 12467
+            },
+            {
+              "text": "部品",
+              "start_ms": 12527,
+              "end_ms": 12867
+            },
+            {
+              "text": "を",
+              "start_ms": 13007,
+              "end_ms": 13027
+            },
+            {
+              "text": "直せる",
+              "start_ms": 13147,
+              "end_ms": 13668
+            },
+            {
+              "text": "唯一",
+              "start_ms": 14268,
+              "end_ms": 14568
+            },
+            {
+              "text": "の",
+              "start_ms": 14568,
+              "end_ms": 14648
+            },
+            {
+              "text": "コツ",
+              "start_ms": 14768,
+              "end_ms": 15029
+            },
+            {
+              "text": "だ",
+              "start_ms": 15069,
+              "end_ms": 15129
+            },
+            {
+              "text": "と",
+              "start_ms": 15189,
+              "end_ms": 15289
+            },
+            {
+              "text": "言った",
+              "start_ms": 15329,
+              "end_ms": 15609
+            },
+            {
+              "text": "。",
+              "start_ms": 15609,
+              "end_ms": 15609
+            }
+          ]
+        },
+        {
+          "text": "田中さんはその話を不思議そうに聞いていた。",
+          "start_ms": 17170,
+          "end_ms": 20772,
+          "words": [
+            {
+              "text": "田中",
+              "start_ms": 17170,
+              "end_ms": 17410
+            },
+            {
+              "text": "さん",
+              "start_ms": 17530,
+              "end_ms": 17690
+            },
+            {
+              "text": "は",
+              "start_ms": 17750,
+              "end_ms": 17850
+            },
+            {
+              "text": "その",
+              "start_ms": 18531,
+              "end_ms": 18771
+            },
+            {
+              "text": "話",
+              "start_ms": 18811,
+              "end_ms": 18991
+            },
+            {
+              "text": "を",
+              "start_ms": 19251,
+              "end_ms": 19271
+            },
+            {
+              "text": "不思議",
+              "start_ms": 19391,
+              "end_ms": 19791
+            },
+            {
+              "text": "そう",
+              "start_ms": 19851,
+              "end_ms": 20011
+            },
+            {
+              "text": "に",
+              "start_ms": 20071,
+              "end_ms": 20151
+            },
+            {
+              "text": "聞いていた",
+              "start_ms": 20211,
+              "end_ms": 20772
+            },
+            {
+              "text": "。",
+              "start_ms": 20772,
+              "end_ms": 20772
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "0": "Morning light is quietly pouring onto the road in front of the convenience store.",
+    "1": "The manager said that staying calm is the one and only trick to repairing the parts of an old clock."
+  },
+  "explanations": [
+    {
+      "word": "流れ込んで",
+      "reading": "ながれこんで",
+      "dictionaryForm": "流れ込む",
+      "definitionEn": "to flow into; to pour in",
+      "explanationJa": "外から中へ流れて入ること",
+      "contextEn": "Morning light pours onto the road."
+    },
+    {
+      "word": "振る舞う",
+      "reading": "ふるまう",
+      "dictionaryForm": "振る舞う",
+      "definitionEn": "to behave; to act (a part)",
+      "explanationJa": "人前である態度をとること",
+      "contextEn": "Acting calmly while repairing the clock."
+    },
+    {
+      "word": "部品",
+      "reading": "ぶひん",
+      "dictionaryForm": "部品",
+      "definitionEn": "part; component",
+      "explanationJa": "機械などを組み立てる一つ一つの物",
+      "contextEn": "The parts of an old clock."
+    },
+    {
+      "word": "唯一",
+      "reading": "ゆいいつ",
+      "dictionaryForm": "唯一",
+      "definitionEn": "the only; sole",
+      "explanationJa": "ただ一つだけであること",
+      "contextEn": "The one and only trick."
+    },
+    {
+      "word": "不思議",
+      "reading": "ふしぎ",
+      "dictionaryForm": "不思議",
+      "definitionEn": "strange; mysterious",
+      "explanationJa": "わけがわからないこと",
+      "contextEn": "Tanaka listened as if the story were strange."
+    }
+  ]
+}

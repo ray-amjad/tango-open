@@ -1,0 +1,53 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // SETUP.md says which of these to change before the first deploy: database_id, R2_ACCOUNT_ID and APP_URL.
+  "name": "tango",
+  "main": "src/worker/index.ts",
+  "minify": true,
+  "compatibility_date": "2026-09-20",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/m/*"]
+  },
+  "d1_databases": [
+    // `wrangler d1 create tango` prints the id. Local development works with the placeholder.
+    { "binding": "DB", "database_name": "tango", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "drizzle" }
+  ],
+  "r2_buckets": [
+    // Card audio and pictures, videos, recordings.
+    { "binding": "MEDIA", "bucket_name": "tango-media" },
+    // 聴く (Listen): audiobook and podcast mp3s, and shadowing takes of them.
+    { "binding": "AUDIOBOOKS_MEDIA", "bucket_name": "tango-audiobooks" }
+  ],
+  // AI (src/server/ai.ts): every model call goes through AI Gateway AI_GATEWAY_ID on this binding. Claude models use the
+  // Anthropic key you store in that gateway (BYOK, alias AI_GATEWAY_BYOK_ALIAS; no key here); `@cf/…` models run on
+  // Workers AI. It always runs on Cloudflare, so local dev without `wrangler login` answers 503 for uncached answers.
+  "ai": { "binding": "AI" },
+  "vars": {
+    // "1": the app only reads (src/server/pause.ts), e.g. while moving the database. Always "" otherwise.
+    "WRITES_PAUSED": "",
+    // Where the app lives, e.g. https://tango.<your subdomain>.workers.dev. Used to sign the daily reminder's push.
+    "APP_URL": "",
+    "R2_BUCKET_NAME": "tango-media",
+    // Your Cloudflare account id (`wrangler whoami`). Upload URLs need it.
+    "R2_ACCOUNT_ID": "your-cloudflare-account-id",
+    // 聴く word explanations; "@cf/google/gemma-4-26b-a4b-it" uses Workers AI and needs no Anthropic key.
+    "EXPLANATION_MODEL": "claude-haiku-5-5",
+    // 見る line Explain, word cards and Ask. Claude only.
+    "WATCH_AI_MODEL": "claude-haiku-5-5",
+    "AI_GATEWAY_ID": "default",
+    "AI_GATEWAY_BYOK_ALIAS": "default"
+  },
+  // A custom domain instead of workers.dev: uncomment, and set workers_dev to false.
+  // "routes": [{ "pattern": "tango.example.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "dev": { "port": 8788 },
+  // Every 5 minutes: is today's reminder due? (src/server/reminder.ts; it does nothing while the reminder is off.)
+  // Once an hour of those: keep the sound of watched videos (src/server/videoSound.ts).
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": true }
+}

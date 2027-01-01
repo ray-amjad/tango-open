@@ -1,0 +1,43 @@
+{
+  "decks": {
+    "main": "Main",
+    "deferred": "Deferred"
+  },
+  "_comment_flags": "What each card flag (1-7) means to you, and whether the mining modes may touch it. `ignore: true` makes a flag off-limits to `replace_search --flag N` and `replace_apply --rehab-flag N`: use it for cards that are a record and must never be rewritten. Use {} if you have no flag conventions.",
+  "flags": {
+    "1": {
+      "meaning": "triage: something is wrong with this card, diagnose it",
+      "ignore": false
+    },
+    "2": {
+      "meaning": "flesh out: a bare card that needs building up",
+      "ignore": false
+    }
+  },
+  "known_words": {
+    "interval_threshold": 21,
+    "cache_hours": 6,
+    "sources": [
+      {
+        "deck": null,
+        "field": "sentence"
+      }
+    ],
+    "_comment_extra_words_file": "Optional text file, one word per line, of words you already know but have no mature card for. Useful while the collection is new.",
+    "extra_words_file": ""
+  },
+  "jpdb_priority_csv": "",
+  "_comment_learner_sources": "Teaching material whose sentence clips are evened out to one speaking speed (5.2 morae/s, speed-up only). Matched by source_url substring or by tag. Never list native content.",
+  "learner_sources": {
+    "url_contains": [],
+    "tags": []
+  },
+  "work_dir": "~/sentence-mining",
+  "_comment_leech": "A card tagged `leech` whose current interval is at least struggling_interval days counts as recovered: only the tag is removed. A struggling word rarer than rare_rank_cutoff in jpdb_priority_csv is deferred instead of re-mined (0 = off).",
+  "leech": {
+    "struggling_interval": 21,
+    "rare_rank_cutoff": 20000
+  },
+  "_comment_podcasts": "Podcast mode, one entry per show: {\"my-show\": {\"feed_url\": \"https://example.com/feed.xml\", \"cover\": \"\", \"diarize\": false, \"skip_lemmas\": [], \"skip_substrings\": []}}. See references/podcast-mode.md.",
+  "podcasts": {}
+}

@@ -1,0 +1,1 @@
+CREATE INDEX `notes_ai_pending` ON `notes` (`id`) WHERE ai_instructions <> '';
